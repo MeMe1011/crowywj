@@ -1,11 +1,11 @@
-插件 {
-id("8.2.2" 应用 错误
-id（错误 应用 错误
+plugins {
+    id("com.android.application") version "8.2.2" apply false
+    id("org.jetbrains.kotlin.android") version "1.9.22" apply false
 }
 
-所有项目 {
-    仓库 {
+allprojects {
+    repositories {
         google()
-mavenCentral()
+        mavenCentral()
     }
 }
