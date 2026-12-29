@@ -1,16 +1,17 @@
-插件管理 {
-    仓库 {
+pluginManagement {
+    repositories {
         google()
-mavenCentral()
-gradlePluginPortal()
+        mavenCentral()
+        gradlePluginPortal()
     }
 }
-依赖解析管理 {
-仓库模式。
-    仓库 {
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
         google()
-mavenCentral()
+        mavenCentral()
     }
 }
-rootProject.name =“CrowPet”
-包含(":app")
+
+rootProject.name = "CrowPet"
+include(":app")
